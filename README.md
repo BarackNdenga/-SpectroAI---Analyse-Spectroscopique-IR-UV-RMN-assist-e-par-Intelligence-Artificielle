@@ -1,0 +1,2 @@
+# -SpectroAI---Analyse-Spectroscopique-IR-UV-RMN-assist-e-par-Intelligence-Artificielle
+SpectroAI révolutionne l'analyse spectrale en combinant la rigueur de la spectroscopie analytique avec la puissance des réseaux de neurones profonds. Conçu pour les laboratoires de recherche, l'industrie pharmaceutique et l'éducation, cet outil permet d'identifier rapidement des composés chimiques à partir de leurs signatures spectrales.
